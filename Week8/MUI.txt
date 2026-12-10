@@ -1,0 +1,8 @@
+Another library
+
+It gives us the components out of the box
+It is very to customise 
+Thus it is not a good practise 
+
+Just to install the MUI in our project 
+Read teh default installation documentation
